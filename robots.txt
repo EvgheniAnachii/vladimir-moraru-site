@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://evghenianachii.github.io/vladimir-moraru-site/sitemap.xml

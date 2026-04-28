@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="ro">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Vladimir Moraru | Masaj terapeutic si terapie manuala</title>
+        <meta
+            name="description"
+            content="Vladimir Moraru, specialist calificat in masaj terapeutic, terapie manuala, masaj visceral, dureri de spate, dureri de cap, dureri musculare si recuperare."
+        />
+        <meta
+            name="keywords"
+            content="Vladimir Moraru, masaj terapeutic, terapie manuala, masaj visceral, dureri de spate, dureri de cap, dureri musculare, nerv sciatic, ATM, masaj general, masaj vascular, Chisinau, Moldova"
+        />
+        <meta name="author" content="Vladimir Moraru" />
+        <meta name="robots" content="index, follow" />
+        <meta name="theme-color" content="#3d5a4c" />
+        <link rel="canonical" href="https://evghenianachii.github.io/vladimir-moraru-site/" />
+        <link rel="alternate" hreflang="ro" href="https://evghenianachii.github.io/vladimir-moraru-site/" />
+        <link rel="alternate" hreflang="ru" href="https://evghenianachii.github.io/vladimir-moraru-site/?lang=ru" />
+        <link rel="alternate" hreflang="uk" href="https://evghenianachii.github.io/vladimir-moraru-site/?lang=uk" />
+        <link rel="alternate" hreflang="x-default" href="https://evghenianachii.github.io/vladimir-moraru-site/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Vladimir Moraru | Masaj terapeutic" />
+        <meta
+            property="og:description"
+            content="Masaj terapeutic, terapie manuala, masaj visceral si tratamente pentru dureri de spate, cap, musculare si articulare."
+        />
+        <meta property="og:url" content="https://evghenianachii.github.io/vladimir-moraru-site/" />
+        <meta property="og:locale" content="ro_RO" />
+        <meta property="og:site_name" content="Vladimir Moraru" />
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:title" content="Vladimir Moraru | Masaj terapeutic" />
+        <meta
+            name="twitter:description"
+            content="Specialist calificat in masaj terapeutic, terapie manuala si masaj visceral."
+        />
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "LocalBusiness",
+                "name": "Vladimir Moraru",
+                "description": "Masaj terapeutic, terapie manuala, masaj visceral si tratamente pentru dureri de spate, cap, musculare si articulare.",
+                "telephone": ["+37360124227", "+380973450194"],
+                "areaServed": ["Moldova", "Ukraine"],
+                "priceRange": "$$",
+                "url": "https://evghenianachii.github.io/vladimir-moraru-site/",
+                "knowsAbout": [
+                    "Masaj terapeutic",
+                    "Terapie manuala",
+                    "Masaj visceral",
+                    "Dureri de spate",
+                    "Dureri de cap",
+                    "Nerv sciatic",
+                    "Articulatie temporo-mandibulara"
+                ]
+            }
+        </script>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            :root {
+                --primary: #3d5a4c;
+                --primary-light: #4a6b5a;
+                --background: #f8faf9;
+                --text: #1a2e23;
+                --text-light: #5a6b62;
+                --white: #ffffff;
+                --border: #d4ddd8;
+            }
+
+            body {
+                font-family:
+                    "Inter",
+                    -apple-system,
+                    BlinkMacSystemFont,
+                    sans-serif;
+                background-color: var(--background);
+                color: var(--text);
+                line-height: 1.6;
+            }
+
+            /* Language Switcher */
+            .lang-switcher {
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                display: flex;
+                gap: 8px;
+                z-index: 100;
+                background: var(--white);
+                padding: 8px;
+                border-radius: 12px;
+                box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+            }
+
+            .lang-btn {
+                padding: 8px 16px;
+                border: none;
+                background: transparent;
+                cursor: pointer;
+                font-size: 14px;
+                font-weight: 500;
+                color: var(--text-light);
+                border-radius: 8px;
+                transition: all 0.2s ease;
+            }
+
+            .lang-btn:hover {
+                background: var(--background);
+            }
+
+            .lang-btn.active {
+                background: var(--primary);
+                color: var(--white);
+            }
+
+            /* Header */
+            header {
+                background: linear-gradient(
+                    135deg,
+                    var(--primary) 0%,
+                    var(--primary-light) 100%
+                );
+                color: var(--white);
+                padding: 100px 20px 80px;
+                text-align: center;
+            }
+
+            .header-content {
+                max-width: 800px;
+                margin: 0 auto;
+            }
+
+            .name {
+                font-size: clamp(2rem, 5vw, 3rem);
+                font-weight: 700;
+                margin-bottom: 8px;
+            }
+
+            .title {
+                font-size: 1.1rem;
+                opacity: 0.9;
+                font-weight: 400;
+            }
+
+            /* Main Content */
+            main {
+                max-width: 1000px;
+                margin: 0 auto;
+                padding: 0 20px;
+            }
+
+            /* Services Section */
+            .services {
+                background: var(--white);
+                border-radius: 20px;
+                padding: 40px;
+                margin-top: -40px;
+                box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+                font-weight: 600;
+                margin-bottom: 24px;
+                color: var(--primary);
+                text-align: center;
+            }
+
+            .services-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 16px;
+            }
+
+            .service-item {
+                display: flex;
+                align-items: flex-start;
+                gap: 12px;
+                padding: 16px;
+                background: var(--background);
+                border-radius: 12px;
+                transition: transform 0.2s ease;
+            }
+
+            .service-item:hover {
+                transform: translateY(-2px);
+            }
+
+            .service-icon {
+                width: 40px;
+                height: 40px;
+                background: var(--primary);
+                border-radius: 10px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-shrink: 0;
+            }
+
+            .service-icon svg {
+                width: 20px;
+                height: 20px;
+                fill: var(--white);
+            }
+
+            .service-text {
+                font-size: 0.95rem;
+                color: var(--text);
+            }
+
+            /* Treatments Section */
+            .treatments {
+                margin-top: 40px;
+                padding: 40px;
+                background: var(--white);
+                border-radius: 20px;
+                box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+            }
+
+            .treatments-list {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 12px;
+                list-style: none;
+            }
+
+            .treatments-list li {
+                padding: 14px 18px;
+                background: var(--background);
+                border-radius: 10px;
+                font-size: 0.95rem;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .treatments-list li::before {
+                content: "✓";
+                color: var(--primary);
+                font-weight: 700;
+            }
+
+            /* Contact Section */
+            .contact {
+                margin-top: 40px;
+                padding: 40px;
+                background: var(--white);
+                border-radius: 20px;
+                box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+            }
+
+            .contact-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 24px;
+            }
+
+            .contact-item {
+                display: flex;
+                align-items: center;
+                gap: 16px;
+            }
+
+            .contact-icon {
+                width: 50px;
+                height: 50px;
+                background: var(--primary);
+                border-radius: 12px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-shrink: 0;
+            }
+
+            .contact-icon svg {
+                width: 24px;
+                height: 24px;
+                fill: var(--white);
+            }
+
+            .contact-info {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .contact-label {
+                font-size: 0.85rem;
+                color: var(--text-light);
+            }
+
+            .contact-value {
+                font-size: 1.1rem;
+                font-weight: 600;
+                color: var(--text);
+                text-decoration: none;
+            }
+
+            .contact-value:hover {
+                color: var(--primary);
+            }
+
+            /* Map Section */
+            .map-section {
+                margin-top: 40px;
+                margin-bottom: 60px;
+                border-radius: 20px;
+                overflow: hidden;
+                box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+            }
+
+            .map-section iframe {
+                width: 100%;
+                height: 400px;
+                border: none;
+                display: block;
+            }
+
+            /* Footer */
+            footer {
+                background: var(--primary);
+                color: var(--white);
+                text-align: center;
+                padding: 30px 20px;
+                font-size: 0.9rem;
+                opacity: 0.9;
+            }
+
+            /* Responsive */
+            @media (max-width: 600px) {
+                .lang-switcher {
+                    top: 10px;
+                    right: 10px;
+                    padding: 6px;
+                }
+
+                .lang-btn {
+                    padding: 6px 12px;
+                    font-size: 13px;
+                }
+
+                header {
+                    padding: 80px 20px 60px;
+                }
+
+                .services,
+                .treatments,
+                .contact {
+                    padding: 24px;
+                }
+
+                .services-grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+
+            /* Language content visibility */
+            [data-lang] {
+                display: none;
+            }
+
+            [data-lang="ro"] {
+                display: block;
+            }
+
+            .service-item[data-lang="ro"],
+            .treatments-list li[data-lang="ro"] {
+                display: flex;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- Language Switcher -->
+        <div class="lang-switcher">
+            <button class="lang-btn active" onclick="setLanguage('ro')">
+                RO
+            </button>
+            <button class="lang-btn" onclick="setLanguage('ru')">RU</button>
+            <button class="lang-btn" onclick="setLanguage('ua')">UA</button>
+        </div>
+
+        <!-- Header -->
+        <header>
+            <div class="header-content">
+                <h1 class="name" data-lang="ro">Vladimir Moraru</h1>
+                <h1 class="name" data-lang="ru">Владимир Морару</h1>
+                <h1 class="name" data-lang="ua">Володимир Морару</h1>
+
+                <p class="title" data-lang="ro">Specialist Calificat</p>
+                <p class="title" data-lang="ru">Квалифицированный Специалист</p>
+                <p class="title" data-lang="ua">Кваліфікований Спеціаліст</p>
+            </div>
+        </header>
+
+        <main>
+            <!-- Services -->
+            <section class="services">
+                <h2 class="section-title" data-lang="ro">Servicii</h2>
+                <h2 class="section-title" data-lang="ru">Услуги</h2>
+                <h2 class="section-title" data-lang="ua">Послуги</h2>
+
+                <div class="services-grid">
+                    <!-- Romanian -->
+                    <div class="service-item" data-lang="ro">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text">Masaj terapeutic</span>
+                    </div>
+                    <div class="service-item" data-lang="ro">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text">Terapie manuală</span>
+                    </div>
+                    <div class="service-item" data-lang="ro">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text">Masaj visceral</span>
+                    </div>
+                    <div class="service-item" data-lang="ro">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text"
+                            >Terapie a zonei lombare și a nervului sciatic</span
+                        >
+                    </div>
+                    <div class="service-item" data-lang="ro">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text"
+                            >Masaj al mușchilor masticatori și al articulației
+                            temporo-mandibulare (ATM)</span
+                        >
+                    </div>
+
+                    <!-- Russian -->
+                    <div class="service-item" data-lang="ru">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text">Лечебный массаж</span>
+                    </div>
+                    <div class="service-item" data-lang="ru">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text">Мануальная терапия</span>
+                    </div>
+                    <div class="service-item" data-lang="ru">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text">Висцеральный массаж</span>
+                    </div>
+                    <div class="service-item" data-lang="ru">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text"
+                            >Терапия поясничного отдела и седалищного
+                            нерва</span
+                        >
+                    </div>
+                    <div class="service-item" data-lang="ru">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text"
+                            >Массаж жевательных мышц и ВНЧС</span
+                        >
+                    </div>
+
+                    <!-- Ukrainian -->
+                    <div class="service-item" data-lang="ua">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text">Лікувальний масаж</span>
+                    </div>
+                    <div class="service-item" data-lang="ua">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text">Мануальна терапія</span>
+                    </div>
+                    <div class="service-item" data-lang="ua">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text">Вісцеральний масаж</span>
+                    </div>
+                    <div class="service-item" data-lang="ua">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text"
+                            >Терапія поперекового відділу та сідничного
+                            нерва</span
+                        >
+                    </div>
+                    <div class="service-item" data-lang="ua">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                                />
+                            </svg>
+                        </div>
+                        <span class="service-text"
+                            >Масаж жувальних м&apos;язів та СНЩС</span
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <!-- Treatments -->
+            <section class="treatments">
+                <h2 class="section-title" data-lang="ro">Tratament</h2>
+                <h2 class="section-title" data-lang="ru">Лечение</h2>
+                <h2 class="section-title" data-lang="ua">Лікування</h2>
+
+                <ul class="treatments-list">
+                    <!-- Romanian -->
+                    <li data-lang="ro">Dureri de spate</li>
+                    <li data-lang="ro">Dureri de cap</li>
+                    <li data-lang="ro">Dureri musculare</li>
+                    <li data-lang="ro">Protruzie de disc (hernie)</li>
+                    <li data-lang="ro">Dureri interarticulare</li>
+                    <li data-lang="ro">Masaj visceral</li>
+                    <li data-lang="ro">Masaj general</li>
+
+                    <!-- Russian -->
+                    <li data-lang="ru">Боли в спине</li>
+                    <li data-lang="ru">Головные боли</li>
+                    <li data-lang="ru">Мышечные боли</li>
+                    <li data-lang="ru">Протрузии диска (грыжа)</li>
+                    <li data-lang="ru">Межсуставные боли</li>
+                    <li data-lang="ru">Висцеральный массаж</li>
+                    <li data-lang="ru">Общий массаж</li>
+
+                    <!-- Ukrainian -->
+                    <li data-lang="ua">Біль у спині</li>
+                    <li data-lang="ua">Головний біль</li>
+                    <li data-lang="ua">М&apos;язовий біль</li>
+                    <li data-lang="ua">Протрузія диска (грижа)</li>
+                    <li data-lang="ua">Міжсуглобовий біль</li>
+                    <li data-lang="ua">Вісцеральний масаж</li>
+                    <li data-lang="ua">Загальний масаж</li>
+                </ul>
+            </section>
+
+            <!-- Contact -->
+            <section class="contact">
+                <h2 class="section-title" data-lang="ro">Contact</h2>
+                <h2 class="section-title" data-lang="ru">Контакты</h2>
+                <h2 class="section-title" data-lang="ua">Контакти</h2>
+
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                                />
+                            </svg>
+                        </div>
+                        <div class="contact-info">
+                            <span class="contact-label">Moldova</span>
+                            <a href="tel:+37360124227" class="contact-value"
+                                >+373 60 124 227</a
+                            >
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                                />
+                            </svg>
+                        </div>
+                        <div class="contact-info">
+                            <span class="contact-label">Ukraine</span>
+                            <a href="tel:+380973450194" class="contact-value"
+                                >+380 97 345 0194</a
+                            >
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Map -->
+            <section class="map-section">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2719.5!2d28.8392024!3d47.0174534!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40c97d00514f2bd5%3A0x35ea586cd03f846c!2sVladimir%20Moraru!5e0!3m2!1sen!2s!4v1714300000000!5m2!1sen!2s"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Location Map"
+                >
+                </iframe>
+            </section>
+        </main>
+
+        <footer>
+            <p data-lang="ro">
+                &copy; 2024 Vladimir Moraru - Specialist Calificat în Masaj
+                Terapeutic
+            </p>
+            <p data-lang="ru">
+                &copy; 2024 Владимир Морару - Квалифицированный Специалист по
+                Лечебному Массажу
+            </p>
+            <p data-lang="ua">
+                &copy; 2024 Володимир Морару - Кваліфікований Спеціаліст з
+                Лікувального Масажу
+            </p>
+        </footer>
+
+        <script>
+            const languageMeta = {
+                ro: {
+                    htmlLang: "ro",
+                    title: "Vladimir Moraru | Masaj terapeutic si terapie manuala",
+                    description:
+                        "Vladimir Moraru, specialist calificat in masaj terapeutic, terapie manuala, masaj visceral, dureri de spate, dureri de cap, dureri musculare si recuperare.",
+                    ogLocale: "ro_RO",
+                },
+                ru: {
+                    htmlLang: "ru",
+                    title: "Владимир Морару | Лечебный массаж и мануальная терапия",
+                    description:
+                        "Владимир Морару, квалифицированный специалист: лечебный массаж, мануальная терапия, висцеральный массаж, боли в спине, головные и мышечные боли.",
+                    ogLocale: "ru_RU",
+                },
+                ua: {
+                    htmlLang: "uk",
+                    title: "Володимир Морару | Лікувальний масаж і мануальна терапія",
+                    description:
+                        "Володимир Морару, кваліфікований спеціаліст: лікувальний масаж, мануальна терапія, вісцеральний масаж, біль у спині, головний і м'язовий біль.",
+                    ogLocale: "uk_UA",
+                },
+            };
+
+            const supportedLanguages = ["ro", "ru", "ua"];
+
+            function normalizeLanguage(lang) {
+                const normalized = (lang || "").toLowerCase().split("-")[0];
+                if (normalized === "uk") return "ua";
+                if (supportedLanguages.includes(normalized)) return normalized;
+                return "";
+            }
+
+            function detectBrowserLanguage() {
+                const browserLanguages = navigator.languages || [
+                    navigator.language || "ro",
+                ];
+
+                for (const lang of browserLanguages) {
+                    const normalized = normalizeLanguage(lang);
+                    if (normalized) return normalized;
+                }
+
+                return "ro";
+            }
+
+            function getInitialLanguage() {
+                const params = new URLSearchParams(window.location.search);
+                const queryLanguage = normalizeLanguage(params.get("lang"));
+                if (queryLanguage) return queryLanguage;
+
+                const savedLanguage = normalizeLanguage(
+                    localStorage.getItem("preferred-lang"),
+                );
+                if (savedLanguage) return savedLanguage;
+
+                return detectBrowserLanguage();
+            }
+
+            function updateMeta(lang) {
+                const meta = languageMeta[lang] || languageMeta.ro;
+                document.documentElement.lang = meta.htmlLang;
+                document.title = meta.title;
+
+                const description = document.querySelector(
+                    'meta[name="description"]',
+                );
+                if (description) {
+                    description.setAttribute("content", meta.description);
+                }
+
+                const ogTitle = document.querySelector(
+                    'meta[property="og:title"]',
+                );
+                if (ogTitle) ogTitle.setAttribute("content", meta.title);
+
+                const ogDescription = document.querySelector(
+                    'meta[property="og:description"]',
+                );
+                if (ogDescription) {
+                    ogDescription.setAttribute("content", meta.description);
+                }
+
+                const ogLocale = document.querySelector(
+                    'meta[property="og:locale"]',
+                );
+                if (ogLocale) ogLocale.setAttribute("content", meta.ogLocale);
+
+                const twitterTitle = document.querySelector(
+                    'meta[name="twitter:title"]',
+                );
+                if (twitterTitle) {
+                    twitterTitle.setAttribute("content", meta.title);
+                }
+
+                const twitterDescription = document.querySelector(
+                    'meta[name="twitter:description"]',
+                );
+                if (twitterDescription) {
+                    twitterDescription.setAttribute(
+                        "content",
+                        meta.description,
+                    );
+                }
+            }
+
+            function setLanguage(lang, shouldSave = true) {
+                const selectedLanguage = normalizeLanguage(lang) || "ro";
+
+                document.querySelectorAll(".lang-btn").forEach((btn) => {
+                    btn.classList.toggle(
+                        "active",
+                        btn.textContent.trim().toLowerCase() ===
+                            selectedLanguage,
+                    );
+                });
+
+                document.querySelectorAll("[data-lang]").forEach((el) => {
+                    el.style.display = "none";
+                });
+
+                document
+                    .querySelectorAll(`[data-lang="${selectedLanguage}"]`)
+                    .forEach((el) => {
+                        if (
+                            el.classList.contains("service-item") ||
+                            el.tagName === "LI"
+                        ) {
+                            el.style.display = "flex";
+                        } else {
+                            el.style.display = "block";
+                        }
+                    });
+
+                updateMeta(selectedLanguage);
+
+                if (shouldSave) {
+                    localStorage.setItem("preferred-lang", selectedLanguage);
+                    const url = new URL(window.location.href);
+                    url.searchParams.set(
+                        "lang",
+                        selectedLanguage === "ua" ? "uk" : selectedLanguage,
+                    );
+                    window.history.replaceState({}, "", url);
+                }
+            }
+
+            document.addEventListener("DOMContentLoaded", () => {
+                setLanguage(getInitialLanguage(), false);
+            });
+        </script>
+    </body>
+</html>
